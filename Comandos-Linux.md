@@ -1,13 +1,13 @@
 | Comando  | Descripción |
 | ------------- | ------------- |
-| ls | muestra un listado del contenido de un directorio |
+| ls | muestra el contenido del directorio actual (-l muestra en forma de listado detallado) |
 | cd | cambia de directorio	 |
 | cd.. | cambia al directorio anterior |
 | mkdir | crea un nuevo directorio |
-| rmdir | elimina un directorio	 |
+| rmdir | elimina un directorio	vacio |
 | cp | copia un archivo	 |
 | mv | mueve un archivo	 |
-| rm | elimina un archivo |
+| rm | elimina un archivo (-rf elimina un directorio con todos sus archivos) |
 | cat | muestra el contenido del archivo	 |
 | more | muestra el contenido del archivo con pausas |
 | chmod | cambia el atributo de un archivo (1) |
