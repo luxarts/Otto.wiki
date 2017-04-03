@@ -1,1 +1,1 @@
-Bienvenido a la Wiki del proyecto Gideon!
+Bienvenido a la Wiki del proyecto Otto!
